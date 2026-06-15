@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "pm-kisan-samman-nidhi",
+    "scheme_name": "PM-KISAN Samman Nidhi",
+    "age_ews": "18-65",
+    "age_sc": "18-65",
+    "age_general": "18-65",
+    "age_obc": "18-65",
+    "age_st": "18-65",
+    "age_bpl": "18-65",
+    "age_female": "18-65",
+    "age_widowed": "0-0",
+    "marriage_status": ["open_to_all"],
+    "eligible_caste": ["general", "sc", "st", "obc", "ews"],
+    "eligible_BPL": false,
+    "income_range": "<= 800000",
+    "area_type": "both",
+    "occupation": [
+      {
+        "category": "farmer_agriculture_worker",
+        "specifics": ["cultivator", "farmer"]
+      }
+    ],
+    "gender": ["all"],
+    "scheme_type": "individual",
+    "is_pwd_scheme": false,
+    "is_minority_scheme": false,
+    "youth_only": false,
+    "llm_confidence_score": 92.5,
+    "scheme_popularity_score": 95.0,
+    "relevance_score": 88.0,
+    "eligibilityText": "All land-holding farmer families can avail the benefits under the scheme.",
+    "briefDescription": "Financial benefit of Rs. 6000/- per year in three equal installments of Rs. 2000 each.",
+    "level": "Central",
+    "tags": "agriculture,farmer,financial-assistance",
+    "beneficiaryState": "All India"
+  },
+  {
+    "slug": "mukhyamantri-sukanya-yojana",
+    "scheme_name": "Mukhyamantri Sukanya Yojana",
+    "age_ews": "0-18",
+    "age_sc": "0-18",
+    "age_general": "0-18",
+    "age_obc": "0-18",
+    "age_st": "0-18",
+    "age_bpl": "0-18",
+    "age_female": "0-18",
+    "age_widowed": "0-0",
+    "marriage_status": ["single"],
+    "eligible_caste": ["general", "sc", "st", "obc", "ews"],
+    "eligible_BPL": true,
+    "income_range": "<= 300000",
+    "area_type": "both",
+    "occupation": [
+      {
+        "category": "student",
+        "specifics": ["student"]
+      }
+    ],
+    "gender": ["female"],
+    "scheme_type": "individual",
+    "is_pwd_scheme": false,
+    "is_minority_scheme": false,
+    "youth_only": true,
+    "llm_confidence_score": 78.0,
+    "scheme_popularity_score": 65.0,
+    "relevance_score": 72.0,
+    "eligibilityText": "Girl child of BPL families from birth to 18 years of age.",
+    "briefDescription": "Financial assistance for the girl child from birth to 18 years for education and empowerment.",
+    "level": "State",
+    "tags": "girl-child,education,financial-assistance",
+    "beneficiaryState": "Jharkhand"
+  }
+]

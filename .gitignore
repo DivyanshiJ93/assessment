@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment & Secrets
+.env
+.env.local
+.env.production
+credentials.json
+*.key
+*.pem
+*.secret
+service_account*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build & Cache
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+
+# Logs
+logs/
+*.log
+
+# Data (large datasets excluded from repo)
+data/raw/
+data/processed/
+data/missing/
+output/
+*.csv
+!sample_data/*.csv
+
+# Package locks (keep package.json only)
+package-lock.json
+yarn.lock

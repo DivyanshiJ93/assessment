@@ -1,0 +1,14 @@
+{
+  "name": "scheme-eligibility-scraper",
+  "version": "1.0.0",
+  "description": "Puppeteer-based eligibility decision tree scraper for MyScheme.gov.in",
+  "main": "scraper_engine.js",
+  "scripts": {
+    "scrape:single": "node scraper_engine.js",
+    "scrape:batch": "node ../batch_runner/scraper_batch.js",
+    "scrape:batch:shard": "node ../batch_runner/scraper_batch.js 3 0"
+  },
+  "dependencies": {
+    "puppeteer": "^22.15.0"
+  }
+}
