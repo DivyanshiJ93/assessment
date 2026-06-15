@@ -1,6 +1,6 @@
-# Scheme Finder — Jaagruk Bharat
+# Scheme Finder 
 
-**An end-to-end data pipeline and API platform that scrapes, enriches, and serves 3,500+ Indian government schemes across all 36 states and union territories, enabling citizens to discover welfare benefits they are eligible for.**
+**An end-to-end data pipeline and API platform that scrapes, enriches, and serves 8000+ Indian government schemes across all 36 states and union territories, enabling citizens to discover welfare benefits they are eligible for.**
 
 ---
 
@@ -43,7 +43,7 @@ India runs thousands of central and state government welfare schemes, but most c
   MyScheme.gov.in                Raw Scheme JSONs              Enriched Data
   ┌──────────────┐              ┌───────────────┐             ┌──────────────┐
   │  Web Portal  │──Puppeteer──▶│  Per-State     │──LLM──────▶│  Structured  │
-  │  (3500+      │  Scraper     │  JSON Files    │  Pipeline   │  MongoDB     │
+  │  (8000+      │  Scraper     │  JSON Files    │  Pipeline   │  MongoDB     │
   │   schemes)   │              │  + Decision    │             │  Collections │
   └──────────────┘              │    Trees       │             └──────┬───────┘
                                 └───────────────┘                    │
@@ -73,7 +73,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the full system design and data flow 
 ## Repository Structure
 
 ```
-jaagruk-bharat-showcase/
+showcase/
 ├── README.md                          # This file
 ├── ARCHITECTURE.md                    # System design & data flow
 ├── PROJECT_OVERVIEW.md                # Recruiter-facing summary
@@ -206,9 +206,7 @@ curl -X POST http://localhost:8000/api/v1/rerank \
   }'
 ```
 
-## Screenshots
 
-> Screenshots of the running API, Swagger docs, and sample data outputs can be added here.
 
 ## Future Improvements
 
@@ -219,7 +217,3 @@ curl -X POST http://localhost:8000/api/v1/rerank \
 - **Vector search** — semantic similarity matching for natural-language queries
 - **Webhook notifications** — alert users when new matching schemes are published
 
-## Author
-
-**Divyanshi Jain**
-Built as a production data engineering and AI system for making government welfare schemes discoverable and accessible to every Indian citizen.
